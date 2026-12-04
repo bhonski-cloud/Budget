@@ -7,12 +7,12 @@ Repozytorium do śledzenia, planowania i analizy budżetu w formacie Markdown. J
 - `instruction.md` – główne zasady pracy asystenta AI, analizy danych, formatowania i edycji plików.
 - `data/RRRR/` – pliki miesięczne (`RRRR-MM.md`) oraz prognozy kwartalne i roczne.
 - `categories/chart-of-accounts.md` – słownik kategorii przychodów, kosztów stałych i zmiennych oraz oszczędności i inwestycji.
-- `templates/monthly-template.md` – szablon do tworzenia nowego miesiąca rozliczeniowego.
+- `template/monthly-template.md` – szablon do tworzenia nowego miesiąca rozliczeniowego.
 
 ## Rozpoczęcie pracy
 
 1. Zapoznaj się z plikiem `instruction.md` oraz słownikiem `categories/chart-of-accounts.md`.
-2. Na początku miesiąca skopiuj `templates/monthly-template.md` do katalogu odpowiedniego roku, nadając plikowi nazwę `RRRR-MM.md` (np. `2027-01.md`).
+2. Na początku miesiąca skopiuj `template/monthly-template.md` do katalogu odpowiedniego roku, nadając plikowi nazwę `RRRR-MM.md` (np. `2027-01.md`).
 3. Uzupełniaj wartości planowane (`Plan`) oraz rzeczywiste (`Wykonanie`) zgodnie ze strukturą szablonu.
 4. Przechowuj prognozy kwartalne i roczne w katalogu odpowiedniego roku.
 
