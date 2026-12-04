@@ -1,4 +1,4 @@
-# Budżet: 2026-12
+# Budżet: RRRR-MM
 
 ## Podsumowanie
 
