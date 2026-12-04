@@ -7,7 +7,7 @@ Ten dokument określa zasady pracy każdego asystenta AI z repozytorium Budget, 
 Przed analizą, raportem lub edycją danych:
 
 1. Przeczytaj `categories/chart-of-accounts.md` i stosuj dokładne nazwy oraz kody kategorii.
-2. Odczytaj właściwy plan roczny z `data/RRRR/` (np. `data/2027/RRRR-plan.md`, jeśli taki plik istnieje).
+2. Odczytaj właściwy plan roczny z `data/RRRR/` (np. `data/2027/2027-plan.md`, jeśli taki plik istnieje).
 3. Sprawdź odpowiednie pliki miesięczne oraz prognozy kwartalne/roczne, jeśli mają znaczenie dla zadania.
 4. Nie zakładaj, że dane z wcześniejszej rozmowy są aktualne. Za źródło prawdy uznawaj najnowszą wersję plików w repozytorium.
 
